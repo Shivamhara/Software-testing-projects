@@ -1,1 +1,1 @@
-software testing project and manual testing project by shivam haran
+Manual testing project by shivam haran
